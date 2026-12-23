@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="id"></html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pesisir – Produk UMKM Pesisir Dwi</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="UAS_PPW_2501020127.css">
+</head>
+<body>
+<header class="hero">
+  <nav class="wrap">
+    <a href="#" class="logo"><span aria-hidden="true">≈</span> Pesisir</a>
+    <div class="menu">
+      <a href="#katalog">Katalog</a>
+      <a href="#harga">Daftar Harga</a>
+      <a href="#kontak">Hubungi Kami</a>
+    </div>
+    <a href="#katalog" class="menu-hp">KATALOG UMKM</a>
+  </nav>
+  <div class="wrap intro">
+    <p class="eyebrow">KATALOG PRODUK LOKAL</p>
+    <h1>Produk UMKM<br>Pesisir Dwi</h1>
+    <img src="WhatsApp Image 2026-11-26 at 13.08.20.jpeg" alt="Foto Dwi">
+    <p class="lead">Pilih produk lokal dan temukan cara memesannya.</p>
+  </div>
+</header>
+
+<main>
+  <section id="katalog" class="wrap">
+    <p class="eyebrow">01&nbsp; / &nbsp;KATALOG</p>
+    <h2>Pilihan produk</h2>
+    <div class="tools">
+      <input type="search" id="cari" placeholder="Cari nama produk…" aria-label="Cari nama produk">
+      <div class="filter">
+        <button class="aktif" data-filter="semua" aria-pressed="true">Semua</button>
+        <button data-filter="camilan" aria-pressed="false">Camilan</button>
+        <button data-filter="bumbu" aria-pressed="false">Bumbu</button>
+      </div>
+    </div>
+    <div class="grid">
+      <article data-kategori="camilan">
+        <img src="gonggong.jpg" alt="Kerupuk gonggong">
+        <div><span class="tag">Camilan</span><h3>Kerupuk gonggong</h3><p>Olahan laut, kemasan 100 gram.</p></div>
+      </article>
+      <article data-kategori="bumbu">
+        <img src="Sambal Bilis Bumbu.jpg" alt="Sambal bilis">
+        <div><span class="tag bumbu">Bumbu</span><h3>Sambal bilis</h3><p>Sambal ikan bilis, kemasan 150 gram.</p></div>
+      </article>
+      <article data-kategori="camilan">
+        <img src="Kripik Kelapa.jpg" alt="Keripik kelapa">
+        <div><span class="tag">Camilan</span><h3>Keripik kelapa</h3><p>Camilan kelapa, kemasan 100 gram.</p></div>
+      </article>
+    </div>
+    <p id="kosong" role="status" hidden>Produk tidak ditemukan. Coba kata lain atau pilih “Semua”.</p>
+  </section>
+
+  <section id="harga" class="wrap">
+    <p class="eyebrow">02&nbsp; / &nbsp;UKURAN &amp; HARGA</p>
+    <h2>Daftar harga</h2>
+    <div class="tabel">
+      <table>
+        <thead><tr><th>Produk</th><th>Ukuran</th><th>Harga</th></tr></thead>
+        <tbody>
+          <tr><td>Kerupuk gonggong</td><td>100 g</td><td>Rp25.000</td></tr>
+          <tr><td>Sambal bilis</td><td>150 g</td><td>Rp30.000</td></tr>
+          <tr><td>Keripik kelapa</td><td>100 g</td><td>Rp20.000</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="kontak">
+    <div class="wrap kontak">
+      <div>
+        <p class="eyebrow">03&nbsp; / &nbsp;KONTAK</p>
+        <h2>Hubungi kami</h2>
+        <p class="muted">Ingin memesan, bertanya tentang produk, atau menjalin kemitraan? Kirim pesan melalui formulir ini.</p>
+      </div>
+      <form id="form">
+        <div class="dua">
+          <label>Nama<input name="nama" placeholder="Nama lengkap" required></label>
+          <label>Email<input name="email" type="email" placeholder="nama@contoh.com" required></label>
+        </div>
+        <fieldset>
+          <legend>Topik</legend>
+          <label><input type="radio" name="topik" value="Pemesanan" checked> Pemesanan</label>
+          <label><input type="radio" name="topik" value="Informasi produk"> Informasi produk</label>
+          <label><input type="radio" name="topik" value="Kemitraan"> Kemitraan</label>
+        </fieldset>
+        <label>Pesan<textarea name="pesan" rows="4" placeholder="Tulis pesan Anda…" required></textarea></label>
+        <button type="submit">Kirim →</button>
+        <p id="status" role="status"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap"><b>Pesisir</b><span>Katalog produk UMKM</span></div></footer>
+<script src="UAS_PPW_2501020127.js"></script>
+</body>
